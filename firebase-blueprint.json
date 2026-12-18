@@ -1,0 +1,110 @@
+{
+  "entities": {
+    "flats": {
+      "title": "Flat Property Listing",
+      "description": "Flat listings available for rent on Aashiyana platform",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "city": { "type": "string" },
+        "neighborhood": { "type": "string" },
+        "fullAddress": { "type": "string" },
+        "pricePerMonth": { "type": "number" },
+        "securityDeposit": { "type": "number" },
+        "maintenanceFee": { "type": "number" },
+        "bedrooms": { "type": "number" },
+        "bathrooms": { "type": "number" },
+        "areaSqFt": { "type": "number" },
+        "propertyType": { "type": "string" },
+        "amenities": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "images": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "rating": { "type": "number" },
+        "reviewsCount": { "type": "number" },
+        "viewsCount": { "type": "number" },
+        "isMemberListing": { "type": "boolean" },
+        "memberTier": { "type": "string" },
+        "ownerId": { "type": "string" },
+        "description": { "type": "string" },
+        "host": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "phone": { "type": "string" },
+            "email": { "type": "string" },
+            "avatar": { "type": "string" },
+            "isSuperhost": { "type": "boolean" },
+            "isMember": { "type": "boolean" }
+          }
+        },
+        "availableFrom": { "type": "string" },
+        "floor": { "type": "string" },
+        "isFeatured": { "type": "boolean" },
+        "createdByUserId": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["title", "city", "pricePerMonth", "bedrooms", "propertyType"]
+    },
+    "users": {
+      "title": "User Profile",
+      "description": "Platform users (tenants and owners)",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "role": { "type": "string" },
+        "avatar": { "type": "string" },
+        "subscription": {
+          "type": "object",
+          "properties": {
+            "isActive": { "type": "boolean" },
+            "plan": { "type": "string" },
+            "planName": { "type": "string" },
+            "activatedAt": { "type": "string" },
+            "expiresAt": { "type": "string" },
+            "amountPaid": { "type": "number" },
+            "upiId": { "type": "string" },
+            "transactionId": { "type": "string" },
+            "paymentMethod": { "type": "string" },
+            "paymentStatus": { "type": "string" }
+          }
+        },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["name", "email", "role"]
+    },
+    "saved_flats": {
+      "title": "Saved Flat Bookmarks",
+      "description": "User saved favorite flats",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "flatId": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "flatId"]
+    },
+    "rent_requests": {
+      "title": "Rent Inquiries & Requests",
+      "description": "Inquiries sent from tenants to property owners",
+      "type": "object",
+      "properties": {
+        "flatId": { "type": "string" },
+        "tenantId": { "type": "string" },
+        "tenantName": { "type": "string" },
+        "tenantPhone": { "type": "string" },
+        "tenantEmail": { "type": "string" },
+        "message": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["flatId", "tenantName"]
+    }
+  }
+}

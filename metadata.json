@@ -1,0 +1,6 @@
+{
+  "name": "Aashiyana - Indian Flat Rentals",
+  "description": "Flat rental platform to search and filter flats across top Indian cities like Mumbai, Bengaluru, Delhi NCR, Pune, and Hyderabad by price in ₹, location, and amenities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
